@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدبّر | إدارة أموالك بذكاء</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+<script src="../js/main.js" defer></script>  
+</head>
+<body>
+  <aside class="side">
+    <div class="brand"><div class="logo">🪙</div><div><h1>مدبّر</h1><p>إدارة أموالك بذكاء</p></div></div>
+    <nav id="nav"></nav>
+    <h3>إجراءات سريعة</h3>
+    <div id="quick" class="quick"></div>
+  </aside>
+
+  <main>
+    <header class="top card">
+      <div class="brand"><div class="logo">🪙</div><div><h1>مدبّر</h1><p>إدارة أموالك بذكاء</p></div><span class="online">متصل <i></i></span></div>
+      <div class="tools">
+        <button class="tool" aria-label="بحث">🔍</button>
+        <button class="tool" aria-label="الإشعارات">🔔<b>2</b></button>
+        <div class="user"><div><b>سيف أسامة</b><small>حساب مميز</small></div><div class="avatar">س</div></div>
+      </div>
+    </header>
+
+    <section id="stats" class="stats"></section>
+
+    <div class="row-b">
+      <section class="card" id="activity"><h2>الأنشطة الحديثة</h2><div id="activity-list"></div></section>
+      <section class="card" id="transactions">
+        <div class="head"><h2>المعاملات الأخيرة</h2><a href="#transactions" id="all-link">‹ عرض الكل</a></div>
+        <div class="scroll"><table>
+          <thead><tr><th>المعاملة</th><th>الفئة</th><th>التاريخ</th><th>الحالة</th><th>المبلغ</th></tr></thead>
+          <tbody id="tx-body"></tbody>
+        </table></div>
+      </section>
+    </div>
+
+    <div class="row-c">
+      <div class="col">
+        <section class="card" id="budgets"><h2>نظرة عامة على الميزانية</h2><div id="budget-list"></div></section>
+        <section class="card" id="bills"><h2>الفواتير الشهرية</h2><div id="bills-list"></div></section>
+      </div>
+      <div class="col">
+        <section class="card"><h2>الدخل مقابل المصروفات</h2><div id="chart" class="chart"></div></section>
+        <section class="card" id="summary"><div class="head"><h2>ملخص الحساب</h2><a href="#summary">‹ التفاصيل</a></div><div id="summary-list"></div></section>
+      </div>
+      <section class="card" id="cards"><h2>وسائل الدفع</h2><div id="cards-list"></div></section>
+    </div>
+  </main>
+
+  <dialog id="dlg">
+    <h3 id="dlg-title"></h3>
+    <input id="dlg-amount" type="number" min="1" placeholder="المبلغ بالجنيه">
+    <p id="dlg-error" class="error"></p>
+    <div class="dlg-actions"><button id="dlg-ok" class="btn">تأكيد</button><button id="dlg-cancel" class="btn ghost">إلغاء</button></div>
+  </dialog>
+  <script src="../main.js" defer></script>
+  
+</body>
+</html>
